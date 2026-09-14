@@ -1,68 +1,85 @@
-# Project Title
+# <img src="./assets/profile-banner.svg" alt="Muhammad Raja Daffa banner" width="100%" />
 
-![JavaScript](https://img.shields.io/badge/JavaScript-FFFF00?logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python)
+<!-- <h1 align="center">Muhammad Raja Daffa</h1> -->
+<p align="center">
+  <!-- <strong>Rza</strong><br /> -->
+  ☕ Coding Enthusiast | 🎨 UI/UX | 🚀 SaaS Builder | ⛏️ Minecraft Server Developer
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?logo=vue.js)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwind-css)
-![SASS](https://img.shields.io/badge/SASS-CC6699?logo=sass)
+<p align="center">
+  <a href="https://rzadaffa.netlify.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-1E88E5?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://www.tiktok.com/@rzadaffa_"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
+  <a href="mailto:muhammadrajadaffa@gmail.com"><img src="https://img.shields.io/badge/Email-FFFFFF?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335" alt="Email" /></a>
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-8CC84B?logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-000000?logo=express)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?logo=fastapi)
+## Tech Stack
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb)
-![Redis](https://img.shields.io/badge/Redis-D82C20?logo=redis)
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="./assets/filament-badge.svg" alt="Filament" />
+  <img src="https://img.shields.io/badge/Vue.js-111827?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Nuxt-111827?style=for-the-badge&logo=nuxt&logoColor=00DC82" alt="Nuxt" />
+  <img src="https://img.shields.io/badge/Pinia-111827?style=for-the-badge&logo=pinia&logoColor=FFD859" alt="Pinia" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Figma-111827?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
+  <img src="https://img.shields.io/badge/draw.io-111827?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705" alt="draw.io" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/REST_API-111827?style=for-the-badge&logo=fastapi&logoColor=22C55E" alt="REST API" />
+  <img src="https://img.shields.io/badge/Postman-111827?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
+  <img src="https://img.shields.io/badge/k6-111827?style=for-the-badge&logo=k6&logoColor=7D64FF" alt="k6" />
+  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Nginx-111827?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Netlify-111827?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Railway-111827?style=for-the-badge&logo=railway&logoColor=FFFFFF" alt="Railway" />
+</p>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=github-actions)
-![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?logo=amazonaws)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-006900?logo=digitalocean)
+### Minecraft Server Development
 
-![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?logo=cypress)
-![React Testing Library](https://img.shields.io/badge/React%20Testing%20Library-E33332?logo=testinglibrary)
-![Vitest](https://img.shields.io/badge/Vitest-5E4B8C?logo=vitest)
+<p align="center">
+  <img src="./assets/minecraft-server-badge.svg" alt="Minecraft Server Administration" />
+  <img src="https://img.shields.io/badge/Server_Scripting-111827?style=for-the-badge&logo=gnubash&logoColor=E6F7FF" alt="Server Scripting" />
+  <img src="./assets/plugin-configuration-badge.svg" alt="Plugin Configuration" />
+  <img src="https://img.shields.io/badge/Server_Customization-111827?style=for-the-badge&logo=craftcms&logoColor=F59E0B" alt="Server Customization" />
+  <img src="https://img.shields.io/badge/YAML-111827?style=for-the-badge&logo=yaml&logoColor=FF6B6B" alt="YAML" />
+  <img src="https://img.shields.io/badge/Skript-111827?style=for-the-badge&logo=script&logoColor=67E8F9" alt="Skript" />
+  <img src="https://img.shields.io/badge/Spigot-111827?style=for-the-badge&logo=spigotmc&logoColor=F4A261" alt="Spigot" />
+  <img src="./assets/papermc-badge.svg" alt="PaperMC" />
+</p>
 
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql)
-![WebSockets](https://img.shields.io/badge/WebSockets-1572B6?logo=websocket)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git)
+## Currently Building
 
-## Problem Solving Approach
-We focus on identifying problems early, analyzing them thoroughly, and implementing effective solutions leveraging modern technologies.
+Building SaaS products, full stack applications, and internal tools with a focus on reliability and practical value.
 
-## Workflow
-Our development process follows agile methodologies with continuous integration and deployment pipelines to ensure quality and efficiency.
+## Cybersecurity Fundamentals
 
-## Featured Projects
-- **Inventory Manager**: An efficient tool for managing stock and inventory.
-- **Realtime Chat Platform**: A real-time messaging application with robust features.
-- **E-commerce Modular**: A flexible e-commerce platform that can be tailored to various business needs.
+<p align="center">
+  🐉 Kali Linux | 🌐 Network Security | 📶 Wireless Security | 🔍 Vulnerability Assessment | 📡 Network Monitoring
+</p>
 
-## Quick Start Guide
-1. Clone the repository: `git clone https://github.com/adull01/adull01.git`
-2. Install dependencies: `npm install`
-3. Start the application: `npm start`
+## GitHub Statistics
 
-## Open Source Contribution
-We welcome contributions! Please fork the repository and submit a Pull Request for any features or fixes.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/github-streak.svg" alt="GitHub contribution streak" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/rhellokitty/rhellokitty/main/metrics.plugin.pagespeed.svg?v=4" alt="PageSpeed metrics for rzadaffa.netlify.app" width="100%" />
+    </td>
+  </tr>
+</table>
 
-## Skills
-- Proficient in JavaScript, TypeScript, Python, and various frameworks.
-- Skilled in frontend and backend development as well as database management.
-- Experienced in cloud services and DevOps practices.
-
-## Contact Information
-Feel free to reach out via email: your_email@example.com
-
-## Call to Action
-Explore our projects, contribute to our repository, and let's collaborate to build something amazing!
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph-dark.svg" alt="Galaga contribution graph" width="100%" />
+  </picture>
+</p>
